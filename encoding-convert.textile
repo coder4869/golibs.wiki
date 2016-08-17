@@ -1,8 +1,7 @@
 # go encoding convert libs: 
 
-## 1. mahonia: http://code.google.com/p/mahonia
+## mahonia: http://code.google.com/p/mahonia
 
-@(
      func ConvertToString(src string, srcCode string, tagCode string) string {
          srcCoder := mahonia.NewDecoder(srcCode)
          srcResult := srcCoder.ConvertString(src)
@@ -11,5 +10,4 @@
          result := string(cdata)
          return result
      }
-)
     Reference: http://studygolang.com/articles/1245
