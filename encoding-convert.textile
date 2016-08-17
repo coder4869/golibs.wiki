@@ -1,6 +1,7 @@
 # go encoding convert libs: 
 
 ## mahonia: http://code.google.com/p/mahonia
+
      func ConvertToString(src string, srcCode string, tagCode string) string {
 
          srcCoder := mahonia.NewDecoder(srcCode)
